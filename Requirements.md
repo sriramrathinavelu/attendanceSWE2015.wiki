@@ -17,10 +17,10 @@ Professors can do following actions
 * Create
 * Mark Attendance
 
-##### Create
+###### Create
 Professors can create classrooms. 
 
-##### Mark Attendance
+###### Mark Attendance
 If a student can't use our system, professor can manually mark his attendance to the classroom directly using the application
 
 #### Students
@@ -60,20 +60,20 @@ Classrooms consists of following attributes
 * Professor
 * Attendance record
 
-##### Location
+###### Location
 Location will be the GPS coordinates of the classroom
 
-#### Dates
+###### Dates
 Dates will be all the dates, the class is scheduled to take place
 
-#### Start and End Time
+###### Start and End Time
 Duration of the class
 
-#### Students
+###### Students
 All the students who registered for the class
 
-#### Professor
+###### Professor
 Professor who created the class
 
-#### Attendance Record
+###### Attendance Record
 Attendance record of each student in the class
