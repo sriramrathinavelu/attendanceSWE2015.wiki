@@ -10,12 +10,12 @@ There are two roles in our application
 
 Professors have following attributes
 
-*Name
+* Name
 
 Professors can do following actions
 
-*Create
-*Mark Attendance
+* Create
+* Mark Attendance
 
 ##### Create
 Professors can create classrooms. 
@@ -27,13 +27,13 @@ If a student can't use our system, professor can manually mark his attendance to
 
 Students have following attributes
 
-*Name
+* Name
 
 Students can do the following actions
 
 * Register
 * Record
-* attendance
+* Attendance
 
 ###### Register
 Students can register for the classrooms created by the professors
@@ -48,7 +48,7 @@ Students can use the application to mark their attendance towards a classroom
 
 There are following entities in our application
 
-*Classrooms
+* Classrooms
 
 #### Classrooms
 
