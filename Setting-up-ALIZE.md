@@ -45,3 +45,5 @@ $ ./configure
 $ make 
 $ sudo make install
 </pre>
+
+* Most of the audio files are off extension .sph, whose significance am yet to understand, but you can convert them to other formats using the following library **sph2pipe_v2.5** available in the link https://www.ldc.upenn.edu/language-resources/tools/sphere-conversion-tools
