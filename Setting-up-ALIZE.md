@@ -1,8 +1,8 @@
 This article talks about setting up ALIZE and LIA_RAL library for voice authentication in a Ubuntu 64 bit machine.
 
-* Download ALIZE 3.0 and LIA_RAL 3.0 from http://mistral.univ-avignon.fr/download_en.html. 
+* Download **ALIZE 3.0** and **LIA_RAL 3.0** from http://mistral.univ-avignon.fr/download_en.html. 
 
-* Download LIA_SPKDet-System_GMM and LIA_SPKDet-Ivector packages from http://mistral.univ-avignon.fr/doc_en.html. In fact this is a tutorial section and they have suggested five methods to do speech recognition. I have chosen first two for consideration because they seem to be popular choices in the literature _[IBM was using I-vectors for their voice authentication but citation needed]_ 
+* Download **LIA_SPKDet-System_GMM** and **LIA_SPKDet-Ivector** packages from http://mistral.univ-avignon.fr/doc_en.html. In fact this is a tutorial section and they have suggested five methods to do speech recognition. I have chosen first two for consideration because they seem to be popular choices in the literature _[IBM was using I-vectors for their voice authentication but citation needed]_ 
 
 * Download SPRO package from the link http://www.irisa.fr/metiss/guig/spro/download.html
 
@@ -36,4 +36,12 @@ sriram@ubuntu:/space/itu/voice-auth/spro-4.0$ diff Makefile Makefile.bkp
 &lt; LDADD = -L. -lspro -lm 
 ---
 &gt; LDADD = -lm -L. -lspro 
+</pre>
+
+* Install ALIZE, LIA_RAL and spro libraries using configure, make and make install
+
+<pre>
+$ ./configure
+$ make 
+$ make install
 </pre>
