@@ -33,7 +33,7 @@ drwxrwxr-x  6 sriram sriram     4096 Sep 22 23:10 spro-4.0
 <pre>
 sriram@ubuntu:/space/itu/voice-auth/spro-4.0$ diff Makefile Makefile.bkp 
 90c90
-< LDADD = -L. -lspro -lm 
+&lt; LDADD = -L. -lspro -lm 
 ---
-> LDADD = -lm -L. -lspro 
+&gt; LDADD = -lm -L. -lspro 
 </pre>
