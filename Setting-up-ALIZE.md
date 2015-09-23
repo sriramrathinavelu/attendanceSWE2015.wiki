@@ -43,5 +43,5 @@ sriram@ubuntu:/space/itu/voice-auth/spro-4.0$ diff Makefile Makefile.bkp
 <pre>
 $ ./configure
 $ make 
-$ make install
+$ sudo make install
 </pre>
