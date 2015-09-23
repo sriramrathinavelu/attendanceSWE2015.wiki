@@ -16,12 +16,16 @@ Professors can do following actions
 
 * Create
 * Mark Attendance
+* Activate 
 
 ###### Create
 Professors can create classrooms. 
 
 ###### Mark Attendance
 If a student can't use our system, professor can manually mark his attendance to the classroom directly using the application
+
+###### Activate
+Professors will have an option to activate the application any time during the class and deactivate in 10-15 min, so that students can mark their attendance only during this period of time.
 
 #### Students
 
