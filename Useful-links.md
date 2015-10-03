@@ -6,3 +6,14 @@ I think the below link will be useful for QA team
 
 * https://www.youtube.com/playlist?list=PLDC2A0C8D2EC934C7
 
+## Server Side Programming
+
+### Infrastucture
+* Installing ubuntu as a virtual machine of windows - http://www.psychocats.net/ubuntu/virtualbox
+
+### Python
+* https://docs.python.org/2/tutorial/index.html
+
+### Django
+* http://www.tangowithdjango.com/book17/chapters/overview.html
+
