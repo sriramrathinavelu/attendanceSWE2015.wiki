@@ -29,6 +29,9 @@ I think the below link will be useful for QA team
 
 ### Mongo DB
 
+##### Installation
+* http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
+
 ##### DataModel
 
 * http://docs.mongodb.org/manual/core/data-modeling-introduction/
