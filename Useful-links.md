@@ -1,5 +1,9 @@
 Please post links useful for the project here; So we can share our knowledge :)
 
+## Project Design
+
+* https://itusat.mybalsamiq.com/projects/sat/edit/Test%20mockup
+
 ## Quality Assurance
 
 I think the below link will be useful for QA team
