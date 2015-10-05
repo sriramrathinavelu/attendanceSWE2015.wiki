@@ -21,3 +21,17 @@ I think the below link will be useful for QA team
 ### Django
 * http://www.tangowithdjango.com/book17/chapters/overview.html
 
+### Mongo DB
+
+##### DataModel
+
+* http://docs.mongodb.org/manual/core/data-modeling-introduction/
+
+##### Read and Write
+
+* http://docs.mongodb.org/manual/core/crud-introduction/
+
+### Django-Mongo DB Integration
+
+* http://staltz.com/djangoconfi-mongoengine/#/
+* http://petrkout.com/programming/setting-up-django-with-mongodb/
