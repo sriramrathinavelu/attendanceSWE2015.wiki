@@ -6,4 +6,5 @@
 
 * If a class is cancelled, there is no way of notifying the system about it's cancellation.
 
-* If a student tries to register as a professor using professor's itu.edu ID
+#### Student tries to register as a professor 
+* If a student fills a professor's registration form using his itu.edu ID
