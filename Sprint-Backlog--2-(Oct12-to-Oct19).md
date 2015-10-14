@@ -7,4 +7,4 @@
 
 
 ## QA
-- Generate test cases for FE screens. (Allot unique id#)
+- Generate test cases for FE screens/PRD. (Allot unique id#)
