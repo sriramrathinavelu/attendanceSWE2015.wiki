@@ -38,3 +38,4 @@
 
 ## QA 
 - Regression testings on FE screens
+- Generate necessary test cases
