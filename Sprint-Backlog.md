@@ -24,7 +24,7 @@
 
 
 ### Back End- 
-- Rest endpoint (UI)
+- Rest endpoint (UI) [Professors and courses]
 
 
 ### QA
