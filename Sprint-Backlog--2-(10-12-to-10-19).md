@@ -1,10 +1,10 @@
-# Front End- (IOS/Android)
+## Front End- (IOS/Android)
 - Professor Registration Screen 1 to 4 (including elements)
 
 
-# Back End- 
+## Back End- 
 - Rest endpoint (UI)
 
 
-# QA
+## QA
 - Generate test cases for FE screens. (Allot unique id#)
