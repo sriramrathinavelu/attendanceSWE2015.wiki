@@ -13,10 +13,10 @@
 
 
 
-## STAGE-2 (November 15th)
+## STAGE-2 (Oct 12th to Nov 15th)
 ##FrontEnd
 - All UI Screens
--Logic
+- Logic
 
 ##BackEnd
 - RestEndpoint (UI)
@@ -24,3 +24,17 @@
 
 ##QA
 - Test cases for FE screens using logic
+
+
+## STAGE- 3 (Nov 16 to Dec 18)
+##FrontEnd
+- API Integration
+- Unit Testing
+
+## BackEnd
+- Alize- Rest Integration 
+- Creating necessary UML's
+
+
+## QA 
+- Regression testings on FE screens
