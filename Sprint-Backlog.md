@@ -17,7 +17,7 @@
 
 
 
-## Sprint Backlog  2 (Oct12 to Oct19)
+## Sprint Backlog 2 (Oct12 to Oct19)
 
 ### Front End- (IOS/Android)
 - Professor Registration Screen 1 to 4 (including elements)
