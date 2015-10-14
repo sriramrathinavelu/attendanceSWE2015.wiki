@@ -1,5 +1,5 @@
 ##FrontEnd
-- UI -Screens
+- All UI Screens
 -Logic
 
 ##BackEnd
