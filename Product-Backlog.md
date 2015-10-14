@@ -9,4 +9,4 @@
 * Drawing GPS co-ordinates
 * Final high level architecture 
 * Refinement of PRD as per Prof
-* Developing code for First two Screens at least  
+* Developing code for all Screens (with elements)  
