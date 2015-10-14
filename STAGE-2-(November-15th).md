@@ -7,4 +7,4 @@
 - Basic Prototype of Alize 
 
 ##QA
-- Test cases for FE screens
+- Test cases for FE screens using logic
