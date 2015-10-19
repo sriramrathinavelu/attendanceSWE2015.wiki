@@ -8,3 +8,6 @@
 
 #### Student tries to register as a professor 
 * If a student fills a professor's registration form using his itu.edu ID
+
+#### Push up notification for intimating student to mark attendance if not done.
+* Server will send a push up notifying student to mark attendance during the time-span if they have not done.
