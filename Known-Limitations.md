@@ -11,3 +11,6 @@
 
 #### Push up notification for intimating student to mark attendance if not done.
 * Server will send a push up notifying, student to mark attendance during the time-span if they have not done.
+
+#### Forget Password?
+* if user forget there password . It will be available at Existing users page
