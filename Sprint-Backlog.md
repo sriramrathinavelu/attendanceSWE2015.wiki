@@ -29,3 +29,17 @@
 
 ### QA
 - Generate test cases for FE screens/PRD. (Allot unique id#)
+
+
+
+## Sprint Backlog 3 (Oct19 to Oct26)
+
+### Front End- (IOS/Android)
+- Professor Registration Screen 3 to 8 (including elements)
+- Work on the Left part on 2nd Sprint
+
+### Back End- 
+- Rest endpoint (UI) [Professors and courses]
+
+### QA
+- Generate test cases for (1 to 3) FE screens/PRD. (Professor & Student Mockups)
