@@ -43,3 +43,37 @@
 
 ### QA
 - Generate test cases for (1 to 3) FE screens/PRD. (Professor & Student Mockups)
+
+
+
+## Sprint Backlog 4 (Oct26 to Nov2)
+### Front End- (IOS)
+- Professor Registration following Screen (including elements)
+Add class (weekday/weekend)
+Generate Report
+Toast screen
+Manual attendance Screen(a)
+Manual attendance Screen(b)
+
+### Front End- (Android)
+- Professor Registration following Screen (including elements)
+Login page
+New Professor Registration form
+Manage Courses
+Add class (weekday/weekend)
+Generate Report
+Toast screen
+Manual attendance Screen(a)
+Manual attendance Screen(b)
+
+
+### Back End- 
+- Rest endpoint (UI) [Professors and courses]
+
+
+### QA
+Test navigation of completed screens
+
+
+
+
