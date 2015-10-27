@@ -49,22 +49,22 @@
 ## Sprint Backlog 4 (Oct26 to Nov2)
 ### Front End- (IOS)
 - Professor Registration following Screen (including elements)
-Add class (weekday/weekend)
-Generate Report
-Toast screen
-Manual attendance Screen(a)
-Manual attendance Screen(b)
+1. Add class (weekday/weekend)
+2. Generate Report
+3. Toast screen
+4. Manual attendance Screen(a)
+5. Manual attendance Screen(b)
 
 ### Front End- (Android)
 - Professor Registration following Screen (including elements)
-Login page
-New Professor Registration form
-Manage Courses
-Add class (weekday/weekend)
-Generate Report
-Toast screen
-Manual attendance Screen(a)
-Manual attendance Screen(b)
+1. Login page
+2. New Professor Registration form
+3. Manage Courses
+4. Add class (weekday/weekend)
+5. Generate Report
+6. Toast screen
+7. Manual attendance Screen(a)
+8. Manual attendance Screen(b)
 
 
 ### Back End- 
