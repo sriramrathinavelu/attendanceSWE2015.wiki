@@ -53,7 +53,7 @@
 2. Generate Report
 3. Toast screen
 4. Manual attendance Screen(a)
-5. Manual attendance Screen(b)
+5. [x]Manual attendance Screen(b)
 
 ### Front End- (Android)
 - Professor Registration following Screen (including elements)
