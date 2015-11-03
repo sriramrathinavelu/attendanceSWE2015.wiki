@@ -90,7 +90,7 @@ Test navigation of completed screens
 2. [ ] Generate Report
 3. [ ] Toast screen
 4. [ ] Manual attendance Screen(a)
-5. [] Manual attendance Screen(b)
+5. [ ] Manual attendance Screen(b)
 - Student Registration following Screen (including elements)
 1. [ ] Student Registration form
 
