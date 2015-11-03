@@ -74,6 +74,37 @@
 ### QA
 Test navigation of completed screens
 
+## Sprint Backlog 4 (Nov2 to Nov9)
+### Front End- (IOS)
+- Professor Registration following Screen (including elements)
+1. [ ] Add class (weekday/weekend)
+2. [] Complete all old screens (left-outs)
+- Student Registration following Screen (including elements)
+1. [ ] Student Registration form
+2. []  Voice Sample
+3. [] Student dashboard
 
+### Front End- (Android)
+- Professor Registration following Screen (including elements)
+1. [] Add class (weekday/weekend)
+2. [] Generate Report
+3. [] Toast screen
+4. [] Manual attendance Screen(a)
+5. [] Manual attendance Screen(b)
+- Student Registration following Screen (including elements)
+1. [ ] Student Registration form
+
+
+### Back End- 
+- API (11/05)
+- 
+
+### QA (IOS)
+- Test navigation of completed screens
+- BackEnd support
+
+### QA (Android)
+- Test navigation of completed screens
+- BackEnd support
 
 
