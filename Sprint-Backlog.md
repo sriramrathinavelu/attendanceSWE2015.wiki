@@ -57,14 +57,14 @@
 
 ### Front End- (Android)
 - Professor Registration following Screen (including elements)
-1. Login page
-2. New Professor Registration form
-3. Manage Courses
-4. Add class (weekday/weekend)
-5. Generate Report
-6. Toast screen
-7. Manual attendance Screen(a)
-8. Manual attendance Screen(b)
+1. [x] Login page
+2. [x] New Professor Registration form
+3. [ ] Manage Courses
+4. [ ] Add class (weekday/weekend)
+5. [ ] Generate Report
+6. [ ] Toast screen
+7. [ ] Manual attendance Screen(a)
+8. [ ] Manual attendance Screen(b)
 
 
 ### Back End- 
@@ -106,5 +106,4 @@ Test navigation of completed screens
 ### QA (Android)
 - Test navigation of completed screens
 - BackEnd support
-
 
