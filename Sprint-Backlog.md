@@ -92,7 +92,7 @@ Test navigation of completed screens
 4. [ ] Manual attendance Screen(a)
 5. [ ] Manual attendance Screen(b)
 - Student Registration following Screen (including elements)
-1. [ ] Student Registration form
+1. [x] Student Registration form
 
 
 ### Back End- 
@@ -106,4 +106,3 @@ Test navigation of completed screens
 ### QA (Android)
 - Test navigation of completed screens
 - BackEnd support
-
