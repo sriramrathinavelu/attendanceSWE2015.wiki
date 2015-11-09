@@ -53,3 +53,33 @@ If you get a permission denied error, you will have to generate public keys and 
 
 Use instructions from official mongodb website to install it (Server being a debian machine, I used the instructions from the link https://docs.mongodb.org/manual/tutorial/install-mongodb-on-debian/)
 
+* Setting Up Db (Schema)
+
+<pre>
+$ mongo
+</pre>
+
+Use the command mongo to activate the mongo db client shell
+
+<pre>
+> use SAT
+</pre>
+
+use this command to create a new database (schema) called SAT
+
+* Setting up a User
+
+<pre>
+> db.createUser({user:"SATadmin", pwd:"SATadmin", roles:[{role:"readWrite", db:"SAT"}]})
+Successfully added user: {
+        "user" : "SATadmin",
+        "roles" : [
+                {
+                        "role" : "readWrite",
+                        "db" : "SAT"
+                }
+        ]
+}
+</pre>
+
+Use this command to create a new user called SATadmin in mongodb. django will connect with mongo db using this user
