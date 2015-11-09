@@ -1,6 +1,6 @@
 This section covers setting up the server on a debian based machine like Ubuntu
 
-#### Server
+## Server
 
 * Install Python Dev
 
@@ -35,7 +35,7 @@ $ source bin/activate
 (venv)$ 
 </pre>
 
-## Check out the code
+#### Check out the code
 
 > Make sure you check out the code while you are in the virtual base directory.
 
@@ -47,7 +47,7 @@ If you get an error "git command not found" please install git using the command
 
 If you get a permission denied error, you will have to generate public keys and update the github ssh keys or clone your own repository. you can find help on this topic online
 
-## Mongo DB
+#### Mongo DB
 
 * Installation
 
