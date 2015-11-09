@@ -40,14 +40,16 @@ $ source bin/activate
 > Make sure you check out the code while you are in the virtual base directory.
 
 <pre>
-(venv) $ git clone git@github.com:sriramrathinavelu/attendanceSWE2015.git
+(venv) $ git clone https://github.com/sriramrathinavelu/attendanceSWE2015.git
 </pre>
 
 If you get an error "git command not found" please install git using the command <pre>sudo apt-get install git</pre>
 
 If you get a permission denied error, you will have to generate public keys and update the github ssh keys or clone your own repository. you can find help on this topic online
 
-* Install Mongo DB Database
+## Mongo DB
+
+* Installation
 
 Use instructions from official mongodb website to install it (Server being a debian machine, I used the instructions from the link https://docs.mongodb.org/manual/tutorial/install-mongodb-on-debian/)
 
