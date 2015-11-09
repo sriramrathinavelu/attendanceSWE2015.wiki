@@ -86,11 +86,11 @@ Test navigation of completed screens
 
 ### Front End- (Android)
 - Professor Registration following Screen (including elements)
-1. [ ] Add class (weekday/weekend)
-2. [ ] Generate Report
-3. [ ] Toast screen
-4. [ ] Manual attendance Screen(a)
-5. [ ] Manual attendance Screen(b)
+1. [x] Add class (weekday/weekend)
+2. [x] Generate Report
+3. [x] Toast screen
+4. [x] Manual attendance Screen(a)
+5. [x] Manual attendance Screen(b)
 - Student Registration following Screen (including elements)
 1. [x] Student Registration form
 
