@@ -44,3 +44,6 @@ I think the below link will be useful for QA team
 
 * http://staltz.com/djangoconfi-mongoengine/#/
 * http://petrkout.com/programming/setting-up-django-with-mongodb/
+
+## Color used by ITU website
+* https://color.adobe.com/ITU-SAT-color-theme-7171808/
