@@ -107,7 +107,7 @@ Test navigation of completed screens
 - Test navigation of completed screens
 - BackEnd support tutorials
 
-## Sprint Backlog 5 (Nov9 to Nov16)
+## Sprint Backlog 6 (Nov9 to Nov16)
 ### Front End- (IOS)
 - Professor Registration following Screen (including elements)
 1. [ ] /Edit/Add class (weekday/weekend)
