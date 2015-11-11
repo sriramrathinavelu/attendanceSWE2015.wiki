@@ -96,13 +96,49 @@ Test navigation of completed screens
 
 
 ### Back End- 
- API (11/05)
+ Uploading of ALIZE+REST on the server
 
 
 ### QA (IOS)
 - Test navigation of completed screens
-- BackEnd support
+- BackEnd support tutorials
 
 ### QA (Android)
 - Test navigation of completed screens
-- BackEnd support
+- BackEnd support tutorials
+
+## Sprint Backlog 5 (Nov9 to Nov16)
+### Front End- (IOS)
+- Professor Registration following Screen (including elements)
+1. [ ] /Edit/Add class (weekday/weekend)
+2. [ ] Complete all old screens (left-outs)
+- Student Registration following Screen (including elements)
+1. [ ] Check In
+2. [ ]  Add Class
+3. [ ] Manage Course
+4. [ ] Generate Report
+5. [ ] Improve logic for login & Registration
+- Overall Integration of screens.
+
+### Front End- (Android)
+- Professor Registration following Screen (including elements)
+1. [ ] Add class (weekday/weekend)
+2. [ ] Fix Bug for Manual attendance Screen
+- Student Registration following Screen (including elements)
+1. [ ] Student Registration form
+2. [ ] Voice Sample
+3. [ ] Check In
+4. [ ] Add Course
+5. [ ] Manage Course
+- Improve overall look of screens
+
+### Back End- 
+  ALIZE Integration
+
+### QA (IOS)
+- Test navigation+logic of updated completed screens
+- REST test (BackEnd support)
+
+### QA (Android)
+- Test navigation+logic of updated APK files of completed screens
+- REST test (BackEnd support)
