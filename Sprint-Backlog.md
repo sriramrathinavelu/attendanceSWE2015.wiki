@@ -142,3 +142,39 @@ Test navigation of completed screens
 ### QA (Android)
 - Test navigation+logic of updated APK files of completed screens
 - REST test (BackEnd support)
+
+
+## Sprint Backlog 6 (Nov16 to Nov23)
+### Front End- (IOS)
+- Professor Registration following Screen (including elements)
+1. [ ] Edit/Add class (weekday/weekend)
+2. [ ] Complete all old screens (left-outs)
+
+- LOGICS for **Prof/Student Screen**
+1. [ ] Registration
+2. [ ] Manage Course
+
+### Front End- (Android)
+- Professor Registration
+1. [ ] Text field for manual attendance
+2. [ ] Complete Student Registration form
+3. [ ] Bug Fix for previous screens
+4. Improve overall Look
+
+- LOGICS for **Prof/Student Screen**
+1. [ ] Voice Sample
+2. [ ] Check in
+3. [ ] Manage Course
+
+
+### Back End- 
+  ALIZE Integration 
+
+
+### QA (IOS)
+- Test navigation+logic of updated completed screens
+- REST test (BackEnd support)
+
+### QA (Android)
+- Test navigation+logic of updated APK files of completed screens
+- REST test (BackEnd support)
