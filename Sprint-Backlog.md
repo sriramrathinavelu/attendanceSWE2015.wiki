@@ -144,7 +144,7 @@ Test navigation of completed screens
 - REST test (BackEnd support)
 
 
-## Sprint Backlog 6 (Nov16 to Nov23)
+## Sprint Backlog 7 (Nov16 to Nov23)
 ### Front End- (IOS)
 - Professor Registration following Screen (including elements)
 1. [ ] Edit/Add class (weekday/weekend)
