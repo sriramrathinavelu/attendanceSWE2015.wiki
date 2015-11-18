@@ -25,7 +25,7 @@
     - validates email address @student.itu.edu for students(will change to students.itu.edu in next version) 
 
 ### Testing
-- Text field on Dashboard
+- Added Text field on Dashboard. Fill in a 2 character code and press `Request` button
     - 'lg' to get a example login token
     - 'rg' to get a example of duplicate register message
     - 'pf' to get a example Professor data
