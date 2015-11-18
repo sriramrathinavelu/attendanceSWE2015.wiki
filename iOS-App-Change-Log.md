@@ -11,3 +11,21 @@
 - Added validation for login, and if passed the validation will go to dashboard
 - Added Student Registration page (2 pages)
 - Added image picker for registration page
+
+## v0.6
+**2015-11-17**
+
+- New screen student Check In
+- New screen student manage course
+- New screen student add course
+- Added Login function (be able to connect to the server)
+- Validate student registration form before submit
+- Validate professor registration form before submit
+    - validates email address @itu.edu for professors
+    - validates email address @student.itu.edu for students(will change to students.itu.edu in next version) 
+
+### Testing
+- Text field on Dashboard
+    - 'lg' to get a example login token
+    - 'rg' to get a example of duplicate register message
+    - 'pf' to get a example Professor data
