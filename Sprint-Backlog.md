@@ -148,11 +148,10 @@ Test navigation of completed screens
 ### Front End- (IOS)
 - Professor Registration following Screen (including elements)
 1. [ ] Edit/Add class (weekday/weekend)
-2. [ ] Complete all old screens (left-outs)
 
 - LOGICS for **Prof/Student Screen**
-1. [ ] Registration
-2. [ ] Manage Course
+1. [ ] Manage Course (add/edit/delete)
+2. [ ] 
 
 ### Front End- (Android)
 - Professor Registration
