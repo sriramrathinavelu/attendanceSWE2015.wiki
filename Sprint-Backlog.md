@@ -155,7 +155,7 @@ Test navigation of completed screens
 
 ### Front End- (Android)
 - Professor Registration
-1. [ ] Text field for manual attendance
+1. [X] Text field for manual attendance
 2. [ ] Complete Student Registration form
 3. [ ] Bug Fix for previous screens
 4. Improve overall Look
