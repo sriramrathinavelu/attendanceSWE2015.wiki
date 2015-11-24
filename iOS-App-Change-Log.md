@@ -24,8 +24,33 @@
     - validates email address @itu.edu for professors
     - validates email address @student.itu.edu for students(will change to students.itu.edu in next version) 
 
+
 ### Testing
-- Added Text field on Dashboard. Fill in a 2 character code and press `Request` button
+- Text field on Dashboard
     - 'lg' to get a example login token
     - 'rg' to get a example of duplicate register message
     - 'pf' to get a example Professor data
+
+
+## v0.7
+**2015-11-23**
+
+- Fixed Student Check In screen UI misplacement on compact screens
+- Fixed student email validation rule. Check for **`students.itu.edu`**
+- In registration form(s/p), now keyboard stays when scrolling the form
+- Add class form: Added keyboard action, go to next when hit return
+- Redesigned Add Course Screen
+- Added Add/Edit course function, can select dates, time slots
+- Added [i] button on login screen
+    - quick login into test1001@itu.edu account
+- Added switch role button
+    - After switch, kill the app and relaunch to see tab bar changes
+- Reset button, changed to icon
+- Picking user role in action sheet instead of a separate screen
+- Register forms redesigned to use the same design as Add Course form
+
+
+#### known issue
+- no validation for day of week / select dates
+- implement multiple date picker
+- Registration Forms won't scroll according to text fields focus
