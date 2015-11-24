@@ -54,3 +54,4 @@
 - no validation for day of week / select dates
 - implement multiple-date picker
 - Registration Forms won't scroll according to text fields focus
+- Keyboard blocking date picker in Add Course Screen
