@@ -147,11 +147,10 @@ Test navigation of completed screens
 ## Sprint Backlog 7 (Nov16 to Nov23)
 ### Front End- (IOS)
 - Professor Registration following Screen (including elements)
-1. [ ] Edit/Add class (weekday/weekend)
+1. [x] ~~Edit/Add class (weekday/weekend)~~
 
 - LOGICS for **Prof/Student Screen**
-1. [ ] Manage Course (add/edit/delete)
-2. [ ] 
+1. [ ] Manage Course (add/edit/delete) `80%`
 
 ### Front End- (Android)
 - Professor Registration
