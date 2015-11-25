@@ -180,24 +180,24 @@ Test navigation of completed screens
 
 ## Sprint Backlog 8 (Nov23 to Nov30)
 ### Front End- (IOS)
-- Voice Recording
-- GPS authentication
-- Uploading Users info to server
-- **API Integration** (Manage Course for both users) 
+1. [ ] Voice Recording
+2. [ ] GPS authentication
+3. [ ] Uploading Users info to server
+4. [ ] **API Integration** (Manage Course for both users) 
 
 ### Front End- (Android)
-- Complete prof/stud **logic** division
-- Complete Add class **logic**
-- Complete manage course slide menu
-- voice recording **logic**
-- Dashboard (prof/stud)
-- Improve overall design
+1. [ ] Complete prof/stud **logic** division
+2. [ ] Complete Add class **logic**
+3. [ ] Complete manage course slide menu
+4. [ ] Voice recording **logic**
+5. [ ] Dashboard (prof/stud)
+6. [ ] Improve overall design
 
 ### BackEnd-
-- Fix Bugs
-- Estimating to complete by (12/04)
+1. [ ] Fix Bugs
+2. [ ] Estimating to complete by (12/04)
 
-### ### QA (IOS)
+### QA (IOS)
 - Test navigation+logic of updated completed screens
 
 
