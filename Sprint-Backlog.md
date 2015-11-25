@@ -176,3 +176,30 @@ Test navigation of completed screens
 ### QA (Android)
 - Test navigation+logic of updated APK files of completed screens
 - REST test (BackEnd support)
+
+
+## Sprint Backlog 8 (Nov23 to Nov30)
+### Front End- (IOS)
+- Voice Recording
+- GPS authentication
+- Uploading Users info to server
+- **API Integration** (Manage Course for both users) 
+
+### Front End- (Android)
+- Complete prof/stud **logic** division
+- Complete Add class **logic**
+- Complete manage course slide menu
+- voice recording **logic**
+- Dashboard (prof/stud)
+- Improve overall design
+
+### BackEnd-
+- Fix Bugs
+- Estimating to complete by (12/04)
+
+### ### QA (IOS)
+- Test navigation+logic of updated completed screens
+
+
+### QA (Android)
+- Test navigation+logic of updated APK files of completed screens
