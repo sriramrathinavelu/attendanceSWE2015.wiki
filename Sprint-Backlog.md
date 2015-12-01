@@ -186,12 +186,12 @@ Test navigation of completed screens
 4. [ ] **API Integration** (Manage Course for both users) 
 
 ### Front End- (Android)
-1. [ ] Complete prof/stud **logic** division
+1. [X] Complete prof/stud **logic** division
 2. [ ] Complete Add class **logic**
 3. [ ] Complete manage course slide menu
-4. [ ] Voice recording **logic**
+4. [X] Voice recording **logic**
 5. [ ] Dashboard (prof/stud)
-6. [ ] Improve overall design
+6. [X] Improve overall design
 
 ### BackEnd-
 1. [ ] Fix Bugs
