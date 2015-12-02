@@ -203,3 +203,26 @@ Test navigation of completed screens
 
 ### QA (Android)
 - Test navigation+logic of updated APK files of completed screens
+
+
+## Sprint Backlog 8 (Nov23 to Nov30)
+### Front End- (IOS)
+
+
+### Front End- (Android)
+
+
+
+
+
+### BackEnd-
+1. [ ] Fix Bugs
+2. [ ] Estimating to complete by (12/04)
+
+### QA (IOS)
+- Test navigation+logic of updated completed screens
+
+
+### QA (Android)
+- Test navigation+logic of updated APK files of completed screens
+- Unit test (to help @tania)
