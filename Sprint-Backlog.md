@@ -205,14 +205,14 @@ Test navigation of completed screens
 - Test navigation+logic of updated APK files of completed screens
 
 
-## Sprint Backlog 9 (Nov23 to Nov30)
+## Sprint Backlog 9 (Nov30 to Dec07 )
 ### Front End- (IOS)
 
 
 ### Front End- (Android)
 1. [ ] bug fix and add logic to-
-- Registration for both user
-- Manage Course
+ Registration for both user
+ Manage Course
 2. [ ] Complete UI Screens
 3. [ ] Unit Testing 
 4. [ ] Dashboard (prof/stud)
