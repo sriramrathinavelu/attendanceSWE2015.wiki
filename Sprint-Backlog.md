@@ -210,10 +210,12 @@ Test navigation of completed screens
 
 
 ### Front End- (Android)
-
-
-
-
+1. [ ] bug fix and add logic to-
+- Registration for both user
+- Manage Course
+2. [ ] Complete UI Screens
+3. [ ] Unit Testing 
+4. [ ] Dashboard (prof/stud)
 
 ### BackEnd-
 1. [ ] Fix Bugs
