@@ -212,9 +212,6 @@ Test navigation of completed screens
  3. [ ] Uploading Users info to server (50%)
  4. [ ] API Integration (Manage Course for both users)
 
-Nice to have-
- Display spinner when login submitted
- Add graph from user data
 
 ### Front End- (Android)
 1. [ ] bug fix and add logic to-
