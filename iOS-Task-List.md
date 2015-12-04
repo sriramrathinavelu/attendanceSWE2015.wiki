@@ -1,7 +1,7 @@
 # iOS Task List
 **Up to Dec 3, 2015**
 
-`P` `S`
+`P`: Professor,  `S`: Student
 
 
 **Registration**
@@ -17,16 +17,13 @@
 - [ ] Add GPS function `in-progress`
 - [ ] Submit to the server
 
-**Manage Classes**
+**Manage Classes** / **Manage Courses**
 
 - [ ] Get course data from server `in-progress` `P`
-
-**Manage Courses**
-
-- [ ] Get course data from server `in-progress`
-- [ ] Add course
-- [ ] Delete course
-- [ ] Add details page, and generate report button
+- [ ] Get course data from server `in-progress` `S`
+- [ ] Add course `S`
+- [ ] Delete course `S`
+- [ ] Add details page, and generate report button `S`
 
 **Generate Reports**
 
