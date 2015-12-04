@@ -227,7 +227,9 @@ Nice to have-
 
 ## Nice to haves-
 - Display spinner when login submitted (IOS)
--  Add graph from user data dashboard
+- Add graph from user data dashboard
+
+
 ### BackEnd-
 1. [ ] Fix Bugs
 2. [ ] Estimating to complete by (12/04)
