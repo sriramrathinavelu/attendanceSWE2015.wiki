@@ -21,9 +21,9 @@
 
 - [ ] Get course data from server `in-progress` `P`
 - [ ] Get course data from server `in-progress` `S`
-- [ ] Add course `S`
-- [ ] Delete course `S`
-- [ ] Add details page, and generate report button `S`
+- [ ] Add course `in-progress` `S` 
+- [ ] Delete course `in-progress` `S`
+- [ ] Add details page, and generate report button `in-progress` `S`
 
 **Generate Reports**
 
