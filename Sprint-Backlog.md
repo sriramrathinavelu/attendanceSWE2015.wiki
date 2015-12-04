@@ -207,7 +207,14 @@ Test navigation of completed screens
 
 ## Sprint Backlog 9 (Nov30 to Dec07 )
 ### Front End- (IOS)
+ 1. [ ] Voice Recording (in progress)
+ 2. [ ] GPS authentication (50%)
+ 3. [ ] Uploading Users info to server (50%)
+ 4. [ ] API Integration (Manage Course for both users)
 
+Nice to have-
+ Display spinner when login submitted
+ Add graph from user data
 
 ### Front End- (Android)
 1. [ ] bug fix and add logic to-
@@ -217,6 +224,10 @@ Test navigation of completed screens
 3. [ ] Unit Testing 
 4. [ ] Dashboard (prof/stud)
 
+
+## Nice to haves-
+- Display spinner when login submitted (IOS)
+-  Add graph from user data dashboard
 ### BackEnd-
 1. [ ] Fix Bugs
 2. [ ] Estimating to complete by (12/04)
