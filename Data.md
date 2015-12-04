@@ -37,8 +37,7 @@ latitude   | longitude
 > Here is some data I get using my own code from my cellphone
 > The result gets stable very quickly
 
-## User Role
- Optional("Professor")
+```
 locations = 37.3889201347408 -121.930782006255
 locations = 37.3889214341987 -121.930782882912
 locations = 37.3889201347408 -121.930782006255
@@ -53,8 +52,7 @@ locations = 37.3888185161976 -121.930809632583
 locations = 37.3888185667222 -121.930946717152
 locations = 37.3888227576738 -121.93095644016
 
-## User Role
- Optional("Professor")
+// relaunch
 locations = 37.388851130416 -121.930973539242
 locations = 37.388851130416 -121.930973539242
 locations = 37.3888960155075 -121.931004803741
@@ -73,4 +71,4 @@ locations = 37.3889900604611 -121.931038163716
 locations = 37.3889900604611 -121.931038163716
 locations = 37.3889900604611 -121.931038163716
 ...
-
+```
