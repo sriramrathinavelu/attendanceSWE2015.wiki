@@ -217,7 +217,7 @@ Test navigation of completed screens
 1. [ ] bug fix and add logic to-
  Registration for both user
  Manage Course
-2. [ ] Complete UI Screens
+2. [X] Complete UI Screens
 3. [ ] Unit Testing 
 4. [ ] Dashboard (prof/stud)
 
