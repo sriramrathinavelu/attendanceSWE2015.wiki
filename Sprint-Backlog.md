@@ -267,7 +267,7 @@ Test navigation of completed screens
 
 #### Back End
 - Bug Fix Alize (Why Getting 1?)
-
+- Voice Recognition fixes
 
 ### QA (IOS)
 - Test navigation+logic of updated completed screens
