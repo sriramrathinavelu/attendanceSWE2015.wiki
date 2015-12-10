@@ -254,7 +254,14 @@ Test navigation of completed screens
 
 
 #### Front End (IOS)
-
+- Integration 
+- Bug fixing as requirements for updated screens
+- Making Request
+1. [ ] Registration for users
+2. [ ] Login for both users
+3. [ ] List of courses for users
+4. [ ] Add/Edit/delete class
+5. [ ] Get class coordinates
 
 
 
