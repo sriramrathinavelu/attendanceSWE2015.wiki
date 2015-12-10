@@ -241,7 +241,7 @@ Test navigation of completed screens
 
 
 ## Sprint Backlog 10 (Dec07 to Dec14 )
-#### Front End
+#### Front End (Android)
 - Change "List" Design
 - Bug Fixes (V4, V5)
 - Integration (User info upload to server)
@@ -253,7 +253,7 @@ Test navigation of completed screens
 5. [ ] Get class coordinates
 
 
-### Front End (IOS)
+#### Front End (IOS)
 
 
 
