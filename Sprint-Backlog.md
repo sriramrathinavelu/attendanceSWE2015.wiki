@@ -241,3 +241,12 @@ Test navigation of completed screens
 
 
 ## Sprint Backlog 10 (Dec07 to Dec14 )
+- Change "List" Design
+- Bug Fixes (V4, V5)
+- Integration (User info upload to server)
+- Making Request
+1. [ ] Registration for users
+2. [ ] Login for both users
+3. [ ] List of courses for users
+4. [ ] Add/Edit/delete class
+5. [ ] Get class coordinates
