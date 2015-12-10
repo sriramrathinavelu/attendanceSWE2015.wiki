@@ -260,3 +260,12 @@ Test navigation of completed screens
 
 #### Back End
 - Bug Fix Alize (Why Getting 1?)
+
+
+### QA (IOS)
+- Test navigation+logic of updated completed screens
+
+
+### QA (Android)
+- Test navigation+logic of updated APK files of completed screens
+- Unit test (to help @tania)
