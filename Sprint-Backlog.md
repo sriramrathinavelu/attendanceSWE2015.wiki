@@ -241,6 +241,7 @@ Test navigation of completed screens
 
 
 ## Sprint Backlog 10 (Dec07 to Dec14 )
+#### Front End
 - Change "List" Design
 - Bug Fixes (V4, V5)
 - Integration (User info upload to server)
@@ -250,3 +251,7 @@ Test navigation of completed screens
 3. [ ] List of courses for users
 4. [ ] Add/Edit/delete class
 5. [ ] Get class coordinates
+
+
+### Front End (IOS)
+
