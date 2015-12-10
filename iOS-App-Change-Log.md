@@ -55,3 +55,28 @@
 - implement multiple-date picker
 - Registration Forms won't scroll according to text fields focus
 - Keyboard blocking date picker in Add Course Screen
+
+## v0.8
+**2015-11-25**
+### FIXED
+- login with valid email with invalid password will not crash now 
+- remove weekends(Sat, Sun) options from add/edit course screen
+- Registration forms are able to scroll freely
+- Keyboard blocking date picker in Add Course Screen
+
+### Added
+- Save Course on Add/Edit
+
+## v0.9
+**2015-12-07**
+
+### Added
+
+- Student add course and delete coruse
+- GPS on check in page
+- record/play audio on check in page 
+
+For testing
+
+- `Tabs` button, to toggle tabs testing(show all tabs for both roles)
+- `Course` button, add / remove fake course data
