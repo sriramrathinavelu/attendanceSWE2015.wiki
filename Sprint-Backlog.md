@@ -310,6 +310,7 @@ Test navigation of completed screens
 ### Discussion
 - Dashboard data API?
 - Attended 4 out of 5 times. Where does this 5 come from?
+- Remove list for Report/Attendance? (abort if it will add too much work for Testers?)
 
 ## Sprint Backlog 10 (Dec14 to Dec21 ) [Mock Presentation]
 #### Front End (Android)
