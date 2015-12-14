@@ -262,6 +262,11 @@ Test navigation of completed screens
     2. [ ] Add/Delete course
 5. [ ] Classrooms
     1. [ ] Get classroom list
+6. [ ] Add manual attendance
+7. [ ] Check in
+8. [ ] Generate Reports
+    1. [ ] Student reports 
+    2. [ ] Professor reports
 
 #### Front End (IOS)
 - Integration 
@@ -283,6 +288,11 @@ Test navigation of completed screens
     2. [ ] Add/Delete course
 5. [ ] Classrooms
     1. [ ] Get classroom list
+6. [ ] Add manual attendance
+7. [ ] Check in
+8. [ ] Generate Reports
+    1. [ ] Student reports 
+    2. [ ] Professor reports
 
 
 #### Back End
