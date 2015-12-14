@@ -246,23 +246,43 @@ Test navigation of completed screens
 - Bug Fixes (V4, V5)
 - Integration (User info upload to server)
 - Making Request
+- API checklist
 1. [ ] Registration for users
+    1. [ ] Register Professor
+    2. [ ] Register Student
+        1. [ ] Voice sample
 2. [ ] Login for both users
-3. [ ] List of courses for users
-4. [ ] Add/Edit/delete class
-5. [ ] Get class coordinates
-
+3. [ ] Manage Courses Professor
+    1. [ ] List user courses
+    2. [ ] Delete course
+    3. [ ] Add/Update weekday course
+    4. [ ] Add/Update weekend course
+4. [ ] Manage Courses Student
+    1. [ ] Get all courses
+    2. [ ] Add/Delete course
+5. [ ] Classrooms
+    1. [ ] Get classroom list
 
 #### Front End (IOS)
 - Integration 
 - Bug fixing as requirements for updated screens
 - Making Request
+- API checklist
 1. [ ] Registration for users
+    1. [ ] Register Professor
+    2. [ ] Register Student
+        1. [ ] Voice sample
 2. [ ] Login for both users
-3. [ ] List of courses for users
-4. [ ] Add/Edit/delete class
-5. [ ] Get class coordinates
-
+3. [ ] Manage Courses Professor
+    1. [ ] List user courses
+    2. [ ] Delete course
+    3. [ ] Add/Update weekday course
+    4. [ ] Add/Update weekend course
+4. [ ] Manage Courses Student
+    1. [ ] Get all courses
+    2. [ ] Add/Delete course
+5. [ ] Classrooms
+    1. [ ] Get classroom list
 
 
 #### Back End
