@@ -80,3 +80,19 @@ For testing
 
 - `Tabs` button, to toggle tabs testing(show all tabs for both roles)
 - `Course` button, add / remove fake course data
+
+## v0.9
+**2015-12-07**
+
+### Dashboard
+- added greeting message
+- added the chart of attendance data
+
+## Course List
+- in row-swipe menu, added button for generating report and manual attendance
+
+### Recording
+- Check in page, hold the button to record, 10 sec maximum, release early will stop early.
+
+For testing
+- the last tab called `Feature` is the debug tab
