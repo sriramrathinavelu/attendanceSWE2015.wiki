@@ -307,7 +307,9 @@ Test navigation of completed screens
 - Test navigation+logic of updated APK files of completed screens
 - Unit test (to help @tania)
 
-
+### Discussion
+- Dashboard data API?
+- Attended 4 out of 5 times. Where does this 5 come from?
 
 ## Sprint Backlog 10 (Dec14 to Dec21 ) [Mock Presentation]
 #### Front End (Android)
