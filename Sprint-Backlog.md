@@ -314,4 +314,15 @@ Test navigation of completed screens
 - Voice file name format
 
 ## Sprint Backlog 11 (Dec14 to Dec21 ) [Mock Presentation]
-#### Front End (Android)
+#### Front End (Android and IOS)
+- Left out integration 
+
+#### BackEnd 
+- Bugs fixes w.r.t integration
+- UML Diagrams
+
+
+#### QA (IOS and Android)
+- Test navigation+logic of updated completed screens
+- Update test results on Rally
+
